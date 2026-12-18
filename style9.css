@@ -1,0 +1,27 @@
+        body {
+            margin: 0; padding: 20px; min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #102d1b, #3e713c, #101010);
+            background-attachment: fixed; text-align: center;
+            animation: fade 1.5s;
+        }
+        .content {
+            max-width: 900px; margin: auto; padding: 25px;
+            background: rgba(0,0,0,0.80);
+            border: 2px solid #FFD700; border-radius: 15px;
+            animation: slide 1.2s;
+        }
+        h1 { color: #FFD700; animation: glow 2s infinite alternate; }
+        h2 { color: #FFD700; }
+        h3 { color: #7CFC00; text-align: left; transition: 0.4s; }
+        h3:hover { color: white; transform: translateX(10px); }
+        p { color: white; text-align: justify; line-height: 1.8; }
+        hr { border: 1px solid #FFD700; margin: 25px 0; }
+        .goal { color: #7CFC00; font-weight: bold; }
+        .navigation { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+        a { background: #4caf50; color: white; padding: 12px 20px; border-radius: 8px; text-decoration: none; transition: 0.3s; }
+        a:hover { background: #FFD700; color: black; transform: scale(1.08); }
+        @keyframes glow { from {text-shadow: 2px 2px 5px black;} to {text-shadow: 0 0 20px #FFD700;} }
+        @keyframes fade { from {opacity: 0;} to {opacity: 1;} }
+        @keyframes slide { from {opacity: 0; transform: translateY(35px);} to {opacity: 1; transform: translateY(0);} }
+        @media(max-width:600px) { body {padding: 10px;} .content {padding: 15px;} }

@@ -1,0 +1,322 @@
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(
+                135deg,
+                #102d1b,
+                #3e713c,
+                #101010,
+                #174d32
+            );
+            background-size: 400% 400%;
+            animation: backgroundMove 12s ease infinite;
+            overflow-x: hidden;
+        }
+
+        /* Animated background */
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            background:
+                radial-gradient(circle at 15% 25%,
+                rgba(124,252,0,0.25), transparent 25%),
+                radial-gradient(circle at 85% 75%,
+                rgba(255,215,0,0.18), transparent 25%);
+            animation: floatingGlow 8s ease-in-out infinite alternate;
+            z-index: 0;
+        }
+
+        .content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: auto;
+            padding: 25px;
+            background: rgba(0,0,0,0.82);
+            border: 2px solid #FFD700;
+            border-radius: 15px;
+            animation: slide 1.2s ease;
+        }
+
+        h1 {
+            color: #FFD700;
+            text-shadow: 3px 3px 5px black;
+            animation: glow 2s infinite alternate;
+        }
+
+        h2 {
+            color: #FFD700;
+            text-shadow: 2px 2px 4px black;
+        }
+
+        h3 {
+            color: #7CFC00;
+            text-align: left;
+            text-shadow: 2px 2px 4px black;
+            transition: 0.4s;
+        }
+
+        h3:hover {
+            color: white;
+            transform: translateX(10px);
+        }
+
+        p {
+            color: white;
+            text-align: justify;
+            line-height: 1.8;
+        }
+
+        hr {
+            border: 1px solid #FFD700;
+            margin: 25px 0;
+        }
+
+        .goal {
+            color: #7CFC00;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        /* Eight page links */
+
+        .page-links {
+            background: rgba(20,50,25,0.85);
+            border: 2px solid #7CFC00;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        dt {
+            margin: 15px 0;
+            text-align: left;
+        }
+
+        dt a {
+            display: block;
+            color: #7CFC00;
+            background: rgba(0,0,0,0.6);
+            padding: 13px;
+            border: 1px solid #4caf50;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: 0.4s;
+        }
+
+        dt a:hover {
+            color: black;
+            background: #FFD700;
+            transform: translateX(12px) scale(1.02);
+            box-shadow: 0 0 15px #7CFC00;
+        }
+
+        /* Navigation buttons */
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .navigation a {
+            background: #4caf50;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .navigation a:hover {
+            background: #FFD700;
+            color: black;
+            transform: scale(1.08);
+        }
+
+        /* Animations */
+
+        @keyframes glow {
+            from {
+                text-shadow: 2px 2px 5px black;
+            }
+
+            to {
+                text-shadow: 0 0 20px #FFD700,
+                             0 0 30px #7CFC00;
+            }
+        }
+
+        @keyframes backgroundMove {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        @keyframes floatingGlow {
+            from {
+                transform: translate(-20px, -10px);
+                opacity: 0.5;
+            }
+
+            to {
+                transform: translate(20px, 15px);
+                opacity: 1;
+            }
+        }
+
+        @keyframes slide {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media(max-width:600px) {
+            body {
+                padding: 10px;
+            }
+
+            .content {
+                padding: 15px;
+            }
+
+            .navigation a {
+                padding: 10px;
+            }
+        }
+  .checklist {
+            background: rgba(20, 40, 20, 0.9);
+            border: 2px solid #7CFC00;
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 30px;
+            text-align: left;
+        }
+
+        .checklist h2 {
+            text-align: center;
+            color: #FFD700;
+        }
+
+        .mission {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 14px;
+            margin: 10px 0;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .mission:hover {
+            background: rgba(124, 252, 0, 0.2);
+            transform: translateX(5px);
+        }
+
+        .mission input {
+            width: 20px;
+            height: 20px;
+            accent-color: #7CFC00;
+            cursor: pointer;
+        }
+
+        .mission label {
+            color: white;
+            cursor: pointer;
+        }
+
+        .mission.completed {
+            background: rgba(0, 200, 80, 0.25);
+        }
+
+        .mission.completed label {
+            color: #7CFC00;
+            text-decoration: line-through;
+        }
+
+        .progress-bg {
+            width: 100%;
+            height: 18px;
+            background: #333;
+            border-radius: 20px;
+            overflow: hidden;
+            margin-top: 20px;
+        }
+
+        .progress-bar {
+            width: 0%;
+            height: 100%;
+            background: linear-gradient(90deg, #32CD32, #FFD700);
+            transition: width 0.5s ease;
+        }
+
+        #progressText {
+            text-align: center;
+            color: #FFD700;
+            font-weight: bold;
+        }
+
+        .reset-btn {
+            display: block;
+            margin: 20px auto;
+            padding: 12px 25px;
+            background: #c0392b;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .reset-btn:hover {
+            background: #ff4136;
+            transform: scale(1.08);
+        }
+
+        #successMessage {
+            text-align: center;
+            color: #7CFC00;
+            font-size: 20px;
+            font-weight: bold;
+            animation: success 0.7s ease;
+        }
+
+        @keyframes success {
+            from {
+                opacity: 0;
+                transform: scale(0.7);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }

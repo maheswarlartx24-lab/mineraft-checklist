@@ -1,0 +1,390 @@
+
+/* GENERAL PAGE DESIGN */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #1a1000,
+        #493000,
+        #171000,
+        #664500
+    );
+
+    color: white;
+}
+
+/* MAIN CONTENT */
+
+.content {
+    max-width: 950px;
+    margin: auto;
+    padding: 30px;
+
+    background: rgba(25, 18, 3, 0.94);
+
+    border: 2px solid #ffd700;
+    border-radius: 18px;
+
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+
+    animation: pageAppear 1s ease;
+}
+
+/* MAIN HEADING */
+
+h1 {
+    text-align: center;
+    color: #ffd700;
+    font-size: 38px;
+
+    text-shadow: 0 0 15px #ffae00;
+
+    animation: glow 2s infinite alternate;
+}
+
+/* SECOND HEADING */
+
+h2 {
+    text-align: center;
+    color: #ffbd35;
+    font-size: 25px;
+}
+
+/* TOPIC HEADINGS */
+
+h3 {
+    color: #ffd700;
+    font-size: 22px;
+    margin-top: 30px;
+
+    border-left: 5px solid #ffae00;
+    padding-left: 12px;
+}
+
+/* PARAGRAPHS */
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #eeeeee;
+}
+
+/* HORIZONTAL LINE */
+
+hr {
+    border: none;
+    height: 2px;
+
+    background: linear-gradient(
+        to right,
+        transparent,
+        #ffd700,
+        #ffae00,
+        transparent
+    );
+
+    margin: 25px 0;
+}
+
+/* FINAL TITLE */
+
+.final-title {
+    margin-top: 35px;
+    color: #ffd700;
+
+    animation: victory 2s infinite alternate;
+}
+
+/* MISSION GOAL */
+
+.goal {
+    text-align: center;
+    padding: 20px;
+
+    color: #ffe680;
+    font-weight: bold;
+
+    background: rgba(255, 215, 0, 0.12);
+
+    border: 1px solid #ffd700;
+    border-radius: 12px;
+}
+
+/* CHECKLIST */
+
+.checklist {
+    margin-top: 40px;
+    padding: 25px;
+
+    background: linear-gradient(
+        135deg,
+        #302000,
+        #4a3300
+    );
+
+    border: 2px solid #ffd700;
+    border-radius: 16px;
+
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.25);
+}
+
+.checklist h2 {
+    color: #ffd700;
+    font-size: 24px;
+}
+
+.checklist-info {
+    text-align: center;
+    color: #ffe680;
+}
+
+/* CHECKLIST ITEMS */
+
+.mission {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 14px;
+    margin: 12px 0;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    border: 1px solid #8a6500;
+    border-radius: 10px;
+
+    transition: 0.3s ease;
+}
+
+.mission:hover {
+    transform: translateX(7px);
+    background: rgba(255, 215, 0, 0.15);
+}
+
+/* CHECKBOX */
+
+.mission input {
+    width: 19px;
+    height: 19px;
+
+    accent-color: #ffd700;
+    cursor: pointer;
+}
+
+/* LABEL */
+
+.mission label {
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* COMPLETED ITEM */
+
+.mission.completed {
+    background: rgba(255, 215, 0, 0.15);
+    border-color: #ffd700;
+}
+
+.mission.completed label {
+    color: #ffd700;
+    text-decoration: line-through;
+}
+
+/* PROGRESS BAR BACKGROUND */
+
+.progress-bg {
+    width: 100%;
+    height: 18px;
+
+    margin-top: 25px;
+
+    background: #171000;
+    border: 1px solid #ffd700;
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+/* PROGRESS BAR */
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        #ffae00,
+        #ffd700,
+        #fff2a6
+    );
+
+    border-radius: 20px;
+
+    transition: width 0.5s ease;
+}
+
+/* PROGRESS TEXT */
+
+#progressText {
+    text-align: center;
+    color: #ffd700;
+    font-weight: bold;
+}
+
+/* SUCCESS MESSAGE */
+
+#successMessage {
+    text-align: center;
+    color: #fff2a6;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* RESET BUTTON */
+
+.reset-btn {
+    display: block;
+    margin: 20px auto 5px;
+
+    padding: 13px 25px;
+
+    background: linear-gradient(
+        90deg,
+        #ffae00,
+        #ffd700
+    );
+
+    color: #211600;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.reset-btn:hover {
+    background: #fff2a6;
+
+    transform: scale(1.06);
+
+    box-shadow: 0 0 15px #ffd700;
+}
+
+/* NAVIGATION */
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    margin-top: 40px;
+}
+
+.navigation a {
+    display: inline-block;
+
+    padding: 12px 20px;
+
+    background: #8a6500;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 8px;
+
+    transition: 0.3s ease;
+}
+
+.navigation a:hover {
+    background: #ffd700;
+    color: #211600;
+
+    transform: translateY(-4px);
+}
+
+/* ANIMATIONS */
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px #ffae00;
+    }
+
+    to {
+        text-shadow: 0 0 22px #ffd700;
+    }
+}
+
+@keyframes victory {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.04);
+    }
+}
+
+@keyframes pageAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .content {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    h3 {
+        font-size: 19px;
+    }
+
+    .checklist {
+        padding: 15px;
+    }
+
+    .navigation {
+        flex-direction: column;
+    }
+
+    .navigation a {
+        text-align: center;
+    }
+}

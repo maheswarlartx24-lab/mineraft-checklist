@@ -1,0 +1,226 @@
+  body {
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #102416, #315b32, #101010);
+            background-attachment: fixed;
+            text-align: center;
+            animation: fade 1.5s;
+        }
+
+        .content {
+            max-width: 900px;
+            margin: auto;
+            padding: 25px;
+            background: rgba(0,0,0,0.85);
+            border: 2px solid #7CFC00;
+            border-radius: 15px;
+            animation: slide 1.2s;
+        }
+
+        h1 {
+            color: #FFD700;
+            text-shadow: 3px 3px 5px black;
+            animation: glow 2s infinite alternate;
+        }
+
+        h2 {
+            color: #FFD700;
+        }
+
+        h3 {
+            color: #7CFC00;
+            text-align: left;
+            text-shadow: 2px 2px 4px black;
+            transition: 0.4s;
+        }
+
+        h3:hover {
+            color: white;
+            transform: translateX(10px);
+        }
+
+        p {
+            color: white;
+            text-align: justify;
+            line-height: 1.8;
+        }
+
+        hr {
+            border: 1px solid #7CFC00;
+            margin: 25px 0;
+        }
+
+        .goal {
+            color: #7CFC00;
+            font-weight: bold;
+        }
+
+        /* CHECKLIST */
+
+        .checklist {
+            margin-top: 35px;
+            padding: 25px;
+            background: rgba(10,30,10,0.95);
+            border: 2px solid #FFD700;
+            border-radius: 15px;
+            box-shadow: 0 0 15px #7CFC00;
+            animation: slide 1.5s;
+        }
+
+        .checklist > p {
+            text-align: center;
+        }
+
+        .mission {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px;
+            margin: 12px 0;
+            background: rgba(255,255,255,0.08);
+            border: 1px solid #7CFC00;
+            border-radius: 8px;
+            text-align: left;
+            transition: 0.3s;
+        }
+
+        .mission:hover {
+            transform: scale(1.03);
+            background: rgba(124,252,0,0.15);
+        }
+
+        .mission input {
+            width: 20px;
+            height: 20px;
+            accent-color: #7CFC00;
+            cursor: pointer;
+        }
+
+        .mission label {
+            color: white;
+            cursor: pointer;
+            flex: 1;
+        }
+
+        .mission.completed label {
+            color: #7CFC00;
+            text-decoration: line-through;
+        }
+
+        .progress-bg {
+            width: 100%;
+            height: 18px;
+            background: #333;
+            border-radius: 20px;
+            margin-top: 25px;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            width: 0%;
+            height: 100%;
+            background: linear-gradient(90deg, #7CFC00, #FFD700);
+            border-radius: 20px;
+            transition: width 0.5s ease;
+        }
+
+        #progressText {
+            color: #FFD700;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        #successMessage {
+            color: #7CFC00;
+            font-weight: bold;
+            text-align: center;
+            font-size: 18px;
+            animation: glow 1s infinite alternate;
+        }
+
+        .reset-btn {
+            background: #d62828;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .reset-btn:hover {
+            background: #FFD700;
+            color: black;
+            transform: scale(1.1);
+        }
+
+        /* NAVIGATION */
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        a {
+            display: inline-block;
+            background: #4caf50;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background: #FFD700;
+            color: black;
+            transform: scale(1.08);
+        }
+
+        /* ANIMATIONS */
+
+        @keyframes glow {
+            from {
+                text-shadow: 2px 2px 5px black;
+            }
+            to {
+                text-shadow: 0 0 20px #FFD700;
+            }
+        }
+
+        @keyframes fade {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slide {
+            from {
+                opacity: 0;
+                transform: translateY(35px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media(max-width:600px) {
+            body {
+                padding: 10px;
+            }
+
+            .content {
+                padding: 15px;
+            }
+
+            .navigation {
+                flex-direction: column;
+            }
+        }

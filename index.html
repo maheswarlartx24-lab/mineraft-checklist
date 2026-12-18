@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minecraft Checklist</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<div class="content">
+
+    <h2>EXPLORE ALL 8 MISSIONS</h2>
+
+    <dl class="page-links">
+
+        <dt><a href="page2.html">1. Starting Your Survival World</a></dt>
+        <dt><a href="page3.html">2. Prepare for Mining</a></dt>
+        <dt><a href="page4.html">3. Find Diamonds</a></dt>
+        <dt><a href="page5.html">4. Enter the Nether</a></dt>
+        <dt><a href="page6.html">5. Collect Ender Pearls</a></dt>
+        <dt><a href="page7.html">6. Find the Stronghold</a></dt>
+        <dt><a href="page8.html">7. Defeat the Ender Dragon</a></dt>
+        <dt><a href="page9.html">8. Complete Minecraft</a></dt>
+
+    </dl>
+
+    <hr>
+
+    <!-- MISSION CHECKLIST -->
+
+    <div class="checklist">
+
+        <h2>⚔ MINECRAFT MISSION CHECKLIST</h2>
+
+        <p style="text-align:center;">
+            Complete all 8 missions and become a Minecraft champion!
+        </p>
+
+        <div class="mission">
+            <input type="checkbox" id="m1" onchange="updateProgress()">
+            <label for="m1">1. Starting Your Survival World</label>
+        </div>
+
+        <div class="mission">
+            <input type="checkbox" id="m2" onchange="updateProgress()">
+            <label for="m2">2. Prepare for Mining</label>
+        </div>
+
+        <div class="mission">
+            <input type="checkbox" id="m3" onchange="updateProgress()">
+            <label for="m3">3. Find Diamonds</label>
+        </div>
+
+        <div class="mission">
+            <input type="checkbox" id="m4" onchange="updateProgress()">
+            <label for="m4">4. Enter the Nether</label>
+        </div>
+
+        <div class="mission">
+            <input type="checkbox" id="m5" onchange="updateProgress()">
+            <label for="m5">5. Collect Ender Pearls</label>
+        </div>
+
+        <div class="mission">
+            <input type="checkbox" id="m6" onchange="updateProgress()">
+            <label for="m6">6. Find the Stronghold</label>
+        </div>
+
+        <div class="mission">
+            <input type="checkbox" id="m7" onchange="updateProgress()">
+            <label for="m7">7. Defeat the Ender Dragon</label>
+        </div>
+
+        <div class="mission">
+            <input type="checkbox" id="m8" onchange="updateProgress()">
+            <label for="m8">8. Complete Minecraft</label>
+        </div>
+
+        <div class="progress-bg">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <p id="progressText">0 / 8 Missions Completed (0%)</p>
+
+        <p id="successMessage"></p>
+
+        <button class="reset-btn" onclick="resetChecklist()">
+            RESET CHECKLIST ↻
+        </button>
+
+    </div>
+
+    <hr>
+
+    <h1>CONGRATULATIONS!</h1>
+
+    <h2>You Completed Minecraft Survival!</h2>
+
+    <h3>1. Explore the End</h3>
+
+    <p>
+        1. Explore the End dimension.<br>
+        2. Find End Cities.<br>
+        3. Search for End Ships.<br>
+        4. Collect useful loot.<br>
+        5. Look for an Elytra.
+    </p>
+
+    <hr>
+
+    <h3>2. Improve Your Survival Base</h3>
+
+    <p>
+        1. Build a bigger house.<br>
+        2. Create a storage room.<br>
+        3. Build farms.<br>
+        4. Make an enchanting room.<br>
+        5. Organize your chests.<br>
+        6. Decorate your base.<br>
+        7. Build a Nether portal room.
+    </p>
+
+    <hr>
+
+    <h3>3. Explore New Adventures</h3>
+
+    <p>
+        1. Explore different biomes.<br>
+        2. Visit villages.<br>
+        3. Find rare structures.<br>
+        4. Collect rare resources.<br>
+        5. Build your own Minecraft city.
+    </p>
+
+    <hr>
+
+    <h3>4. Become a Minecraft Expert</h3>
+
+    <p>
+        1. Learn Redstone.<br>
+        2. Build automatic farms.<br>
+        3. Create secret doors.<br>
+        4. Build impressive structures.<br>
+        5. Try new survival challenges.
+    </p>
+
+    <hr>
+
+    <h1>🏆 MISSION COMPLETED!</h1>
+
+    <p class="goal">
+        You have completed the main Minecraft survival progression.
+        Your next adventure starts now!
+    </p>
+
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>

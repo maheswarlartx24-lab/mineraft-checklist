@@ -1,0 +1,388 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #180000,
+        #701900,
+        #260000,
+        #080000
+    );
+
+    background-attachment: fixed;
+
+    animation: fade 1.5s;
+}
+
+/* MAIN CONTENT */
+
+.content {
+    max-width: 950px;
+    margin: auto;
+    padding: 25px;
+
+    background: rgba(25, 0, 0, 0.92);
+
+    border: 2px solid #FF4500;
+    border-radius: 15px;
+
+    box-shadow: 0 0 25px rgba(255, 69, 0, 0.3);
+
+    animation: slide 1.2s;
+}
+
+/* MAIN HEADING */
+
+h1 {
+    color: #FF6B00;
+
+    text-shadow: 0 0 15px #FF4500;
+
+    animation: glow 2s infinite alternate;
+}
+
+/* SUB HEADING */
+
+h2 {
+    color: #FFB000;
+}
+
+/* TOPIC HEADINGS */
+
+h3 {
+    color: #FF4500;
+
+    text-align: left;
+
+    text-shadow: 2px 2px 4px black;
+
+    transition: 0.4s;
+}
+
+h3:hover {
+    color: #FFD700;
+
+    transform: translateX(10px);
+}
+
+/* PARAGRAPHS */
+
+p {
+    color: white;
+
+    text-align: justify;
+
+    line-height: 1.8;
+}
+
+/* HORIZONTAL LINE */
+
+hr {
+    border: 1px solid #FF4500;
+
+    margin: 25px 0;
+}
+
+/* MISSION GOAL */
+
+.goal {
+    color: #FFD700;
+
+    font-weight: bold;
+
+    text-align: center;
+}
+
+/* CHECKLIST BOX */
+
+.checklist {
+    margin-top: 35px;
+    padding: 25px;
+
+    background: rgba(55, 10, 0, 0.95);
+
+    border: 2px solid #FF8C00;
+
+    border-radius: 15px;
+
+    box-shadow: 0 0 18px #FF4500;
+
+    animation: slide 1.5s;
+}
+
+.checklist h2 {
+    color: #FFD700;
+
+    text-align: center;
+}
+
+.checklist-info {
+    text-align: center;
+}
+
+/* CHECKLIST ITEMS */
+
+.mission {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 14px;
+
+    margin: 12px 0;
+
+    background: rgba(255, 69, 0, 0.12);
+
+    border: 1px solid #FF6B00;
+
+    border-radius: 8px;
+
+    text-align: left;
+
+    transition: 0.3s;
+
+    animation: slide 0.6s;
+}
+
+.mission:hover {
+    background: rgba(255, 140, 0, 0.25);
+
+    transform: scale(1.02);
+}
+
+/* CHECKBOX */
+
+.mission input {
+    width: 19px;
+    height: 19px;
+
+    accent-color: #FF8C00;
+
+    cursor: pointer;
+}
+
+/* LABEL */
+
+.mission label {
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+/* COMPLETED HEADING */
+
+.mission.completed {
+    background: rgba(255, 215, 0, 0.15);
+
+    border-color: #FFD700;
+}
+
+.mission.completed label {
+    color: #FFD700;
+
+    text-decoration: line-through;
+}
+
+/* PROGRESS BACKGROUND */
+
+.progress-bg {
+    width: 100%;
+
+    height: 18px;
+
+    background: #351000;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    margin-top: 25px;
+
+    border: 1px solid #FF8C00;
+}
+
+/* PROGRESS BAR */
+
+.progress-bar {
+    width: 0%;
+
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        #FF4500,
+        #FF8C00,
+        #FFD700
+    );
+
+    border-radius: 20px;
+
+    transition: width 0.5s ease;
+}
+
+/* PROGRESS TEXT */
+
+#progressText {
+    color: #FFD700;
+
+    text-align: center;
+
+    font-weight: bold;
+}
+
+/* SUCCESS MESSAGE */
+
+#successMessage {
+    color: #FFD700;
+
+    text-align: center;
+
+    font-weight: bold;
+
+    font-size: 18px;
+
+    animation: glow 1s infinite alternate;
+}
+
+/* RESET BUTTON */
+
+.reset-btn {
+    background: #B22222;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 8px;
+
+    padding: 12px 25px;
+
+    margin-top: 15px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.reset-btn:hover {
+    background: #FFD700;
+
+    color: black;
+
+    transform: scale(1.08);
+}
+
+/* NAVIGATION */
+
+.navigation {
+    display: flex;
+
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 30px;
+}
+
+.navigation a {
+    display: inline-block;
+
+    background: #B22222;
+
+    color: white;
+
+    padding: 12px 20px;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.navigation a:hover {
+    background: #FF8C00;
+
+    color: black;
+
+    transform: scale(1.08);
+}
+
+/* ANIMATIONS */
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px #FF4500;
+    }
+
+    to {
+        text-shadow: 0 0 20px #FFD700;
+    }
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slide {
+    from {
+        opacity: 0;
+
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .content {
+        padding: 15px;
+    }
+
+    .navigation {
+        flex-direction: column;
+    }
+
+    .navigation a {
+        width: 100%;
+    }
+}
